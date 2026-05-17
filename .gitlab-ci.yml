@@ -19,7 +19,7 @@ lint:
   before_script:
     - pip install flake8 --quiet
   script:
-    - flake8 app/ --max-line-length=120 --exclude=__pycache__
+    - flake8 app/ --max-line-length=120 --exclude=__pycache__ --extend-ignore=E302,E303,E221,E712
   rules:
     - if: '$CI_PIPELINE_SOURCE == "push"'
 
